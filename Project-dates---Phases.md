@@ -5,6 +5,6 @@
 - Game section
 - No log in yet
 
-**startdate testing**
+**Startdate testing**
 
 **Release date**
