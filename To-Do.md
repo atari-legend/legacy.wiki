@@ -6,7 +6,6 @@
 * **Who is it, Screenstar, hotlinks :** What about the text lenght? Will we add a limitiation of the comment length?
 * **Date tile :** DB entries are needed for this, and a new table
 * **Statistics :** Looks a bit boring. Perhaps we can add some slight text colors or something, making the numbers stand out a little more?
-* **Hotlinks :** is just a dummy and need php/mysql.
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone.
 
 
