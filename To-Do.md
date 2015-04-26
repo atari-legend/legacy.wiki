@@ -1,14 +1,10 @@
 **Front page**
 
 * **Menu :** Will be recreated using HTML/CSS instead of graphics --> Bruno
-* **Intro-Tile :** Make more random images.
 * **Latest news tile :** I'm not satisfied with the overall finished look. I still would recommend creating an extra field in the news tab containing a short description especially for the front. Also, the news title needs to be reviewed and perhaps changed for the last 6 DB entries and for the future inputs. Also, the graphics used for the news entries NEED to be changed (and perhaps even historically) as I hate the look of them in the new site (but that is maybe overkill?)
-* **Who is it, Screenstar, hotlinks :** What about the text length? Will we add a limitation of the comment length?
 * **Who is it :** New screenshots needed.
 * **Date tile :** DB entries are needed for this, and a new table
-* **Statistics :** Looks a bit boring.
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone.
-* **Screenstar :** the comment needs to be at lease 225 chars and max 450 chars
 
 
 **Directory structure**
