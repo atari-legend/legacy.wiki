@@ -8,6 +8,7 @@
 * **Date tile :** DB entries are needed for this, and a new table
 * **Statistics :** Looks a bit boring.
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone.
+* **Screenstar :** the comment needs to be at lease 225 chars and max 450 chars
 
 
 **Directory structure**
