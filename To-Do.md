@@ -1,7 +1,7 @@
 **Front page**
 
 * **Menu :** Will be recreated using HTML/CSS instead of graphics --> Bruno
-* **Latest news tile :** I'm not satisfied with the overall finished look. I still would recommend creating an extra field in the news tab containing a short description especially for the front. Also, the news title needs to be reviewed and perhaps changed for the last 6 DB entries and for the future inputs. Also, the graphics used for the news entries NEED to be changed (and perhaps even historically) as I hate the look of them in the new site (but that is maybe overkill?)
+* **Latest news tile :** I'm not satisfied with the overall finished look. Also, the news title needs to be reviewed and perhaps changed for the last 6 DB entries and for the future inputs. Also, the graphics used for the news entries NEED to be changed (and perhaps even historically) as I hate the look of them in the new site (but that is maybe overkill?)
 * **Who is it :** New screenshots needed.
 * **Date tile :** DB entries are needed for this, and a new table
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone.
