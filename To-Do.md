@@ -16,6 +16,11 @@
 
 * Fixing php errors and warnings.
 * Create function to move submissions to comments and reviews to comments. Some submissions and comments are either obvious wrong posts or fit better in comments.
+* Rewrite all mysql to use the mysqli extenssion as the old mysql extension is deprecated.
+* Upgrade Smarty to latest version.
+* If we upgrade to smarty, implement inheritance.
+* Upgrade html to use more css.
+* Implement ajax to get faster and more intelligent edits.
 
 **PHP code**
 
