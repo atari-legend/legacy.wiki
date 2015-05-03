@@ -12,6 +12,11 @@
 * Clean up of the picture (dummy) folder in the template dir
 
 
+**cPanel**
+
+* Fixing php errors and warnings.
+* Create function to move submissions to comments and reviews to comments. Some submissions and comments are either obvious wrong posts or fit better in comments.
+
 **PHP code**
 
 * Clean up of the includes folder files
