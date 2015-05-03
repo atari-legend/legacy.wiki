@@ -8,7 +8,8 @@ check out http://hybridauth.sourceforge.net/ this could possibly do what we want
 * New skin ideas : AL classic – Classic AL tribute, AL Graveyard - ST Graveyard tribute, AL Paci – Pacidemo tribute, AL Zone – Atarizone tribute
 * Change logg.
 Quick sketch for changelogg.
-table 'changelogg'
+
+table changelogg
 changelogg_id - auto increment
 user_id - who did the deed
 change_type - boxscan upload/screenshot upload/image upload/etc
@@ -16,7 +17,7 @@ section - game/demo/company/news/link/interview/article/
 timestamp - when did it happend
 change_text - short text describing the change. something like 25-30 chars
 
-table 'changelogg_game'
+table changelogg_game
 
 changelogg_game_id - auto increment
 game_id - well you know...
