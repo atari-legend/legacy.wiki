@@ -10,6 +10,7 @@ check out http://hybridauth.sourceforge.net/ this could possibly do what we want
 Quick sketch for changelogg.
 
 table changelogg<br>
+
 changelogg_id - auto increment<br>
 user_id - who did the deed<br>
 change_type - boxscan upload/screenshot upload/image upload/etc<br>
@@ -17,11 +18,11 @@ section - game/demo/company/news/link/interview/article/<br>
 timestamp - when did it happend<br>
 change_text - short text describing the change. something like 25-30 chars<br>
 
-table changelogg_game
+table changelogg_game<br>
 
-changelogg_game_id - auto increment
-game_id - well you know...
-changelogg_id - refering to main changelogg table
+changelogg_game_id - auto increment<br>
+game_id - well you know...<br>
+changelogg_id - refering to main changelogg table<br>
 
 
 * Rollback change feature.
