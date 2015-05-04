@@ -1,7 +1,8 @@
 **Front page**
 
-* **Menu :** Will be recreated using HTML/CSS instead of graphics --> Bruno
-* **Latest news tile :** I'm not satisfied with the overall finished look. Also, the news title needs to be reviewed and perhaps changed for the last 6 DB entries and for the future inputs. Also, the graphics used for the news entries NEED to be changed (and perhaps even historically) as I hate the look of them in the new site (but that is maybe overkill?)
+* **Welcome tile :** removal of bg image when width of site gets smaller or equal to 639px
+* **Menu :** recreated in CSS, only the search box is still to do --> Bruno
+* **Latest news tile :** 1) The news images need to be changed 2) a marker will be created to mark a sentence or more of the news update which will be displayed on the front page ([preamble])
 * **Who is it :** New screenshots needed.
 * **Date tile :** DB entries are needed for this, and a new table
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone.
