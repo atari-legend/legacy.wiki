@@ -2,15 +2,11 @@
 
 * **Welcome tile :** removal of bg image when width of site gets smaller or equal to 639px
 * **Menu :** recreated in CSS, only the search box is still to do --> Bruno
-* **Latest news tile :** 1) The news images need to be changed 2) a marker will be created to mark a sentence or more of the news update which will be displayed on the front page ([preamble])
-* **Who is it :** New screenshots needed.
+* **Latest news tile :** 1) The news images need to be changed 2) a marker will be created to mark a sentence or more of the news update which will be displayed on the front page ([preamble]) 3) We would prefer the checkered board look from the original design (black/green)
+* **Who is it :** New screenshots needed for the DB
+* **latest reviews :**more quality control on reviews. Some reviews need to be translated to comments.
 * **Date tile :** DB entries are needed for this, and a new table
-* **Hotlinks images:** the images in the links archive are too small and needs to be redone.
-
-
-**Directory structure**
-
-* Clean up of the picture (dummy) folder in the template dir
+* **Hotlinks images:** the images in the links archive are too small and needs to be redone and added in the DB. DB cleanup needed of this section
 
 
 **cPanel**
@@ -22,8 +18,3 @@
 * If we upgrade to smarty, implement inheritance.
 * Upgrade html to use more css.
 * Implement ajax to get faster and more intelligent edits.
-
-**PHP code**
-
-* Clean up of the includes folder files
-* Clean up of the php files in the include folder --> determine which functions are unnecessary and removed these from the files 
