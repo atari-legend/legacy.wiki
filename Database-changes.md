@@ -8,3 +8,5 @@
 >     \`user_id\` INT(11) NOT NULL,<br>
 >     \`time\` VARCHAR(30) NOT NULL<br>
 > )<br>
+
+Add more indexes to game_id in different game table to speed up queries
