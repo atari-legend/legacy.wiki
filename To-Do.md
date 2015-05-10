@@ -15,6 +15,7 @@
 * Fixing smarty errors and compile warnings.
 * Create function to move reviews to comments. Some reviews obvious wrong posts or fit better in comments.
 * Separation of html and php, there are some places where html is molded into the php files.
+* There are some php pages that need to be separated, several php pages create more then one template file. This is a achived by using conditions. The code is very hard to read and would be simplified by splitting into different files.
 * Separate database modification from the php pages and create separate db_mod_files where modifications are done.
 * Rewrite all mysql to use the mysqli extenssion as the old mysql extension is deprecated.
 * Implement inheritance.
