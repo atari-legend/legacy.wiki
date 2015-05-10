@@ -16,7 +16,6 @@
 * Separation of html and php, there are some places where html is molded into the php files.
 * Separate database modification from the php pages and create separate db_mod_files where modifications are done.
 * Rewrite all mysql to use the mysqli extenssion as the old mysql extension is deprecated.
-* Upgrade Smarty to latest version.
-* If we upgrade to smarty 3, implement inheritance.
+* Implement inheritance.
 * Upgrade html to use more css.
 * Implement ajax to get faster and more intelligent edits.
