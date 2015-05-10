@@ -12,6 +12,7 @@
 **cPanel**
 
 * Fixing php errors and warnings.
+* Fixing smarty errors and compile warnings.
 * Create function to move reviews to comments. Some reviews obvious wrong posts or fit better in comments.
 * Separation of html and php, there are some places where html is molded into the php files.
 * Separate database modification from the php pages and create separate db_mod_files where modifications are done.
