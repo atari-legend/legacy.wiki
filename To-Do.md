@@ -1,6 +1,5 @@
 **Front page**
 
-* **Welcome tile :** removal of bg image when width of site gets smaller or equal to 639px
 * **Menu :** recreated in CSS, only the search box is still to do --> Bruno
 * **Latest news tile :** 1) The news images need to be changed 2) a marker will be created to mark a sentence or more of the news update which will be displayed on the front page ([preamble]) 3) We would prefer the checkered board look from the original design (black/green)
 * **Who is it :** New screenshots needed for the DB
