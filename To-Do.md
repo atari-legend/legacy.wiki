@@ -19,3 +19,4 @@
 * Implement inheritance.
 * Upgrade html to use more css.
 * Implement ajax to get faster and more intelligent edits.
+* Error messages, can $_SESSION be used to pass edit/error messages?
