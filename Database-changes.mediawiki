@@ -10,3 +10,4 @@
 > )<br>
 
 Add more indexes to game_id in different game table to speed up queries
+
