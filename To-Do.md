@@ -9,7 +9,7 @@
 * **screenstar tile:** padding of 'random comment' should be same as game title, a bit space from the bottom of the comment section (also for other tiles)
 * **contact tile:** 'contact us by email' has 2 white lines which need to be removed (border)
 * **frontpage:** we have a rez problem at 1280. This could be serious and needs to be checked thouroughly! 
-
+* **frontpage:** check all files used in front page and see where we can compress. How big is the front? Is it too have in data size?
 
 **cPanel**
 
