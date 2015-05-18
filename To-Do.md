@@ -12,6 +12,7 @@
 * **frontpage:** check all files used in front page and see where we can compress. How big is the front? Is it too have in data size?
 * **frontpage:** Check the animation of the tiles in CHrome and solve 
 * **frontpage:** Remove invaders and add 'Alf' from Union demo, and other art and make it trivia perhaps. Also, sharpen up the bomb in the bottom bar.
+* **screenstar tile:** add a delay on this animation, so it starts after the tiles have slide in position
 
 **cPanel**
 
