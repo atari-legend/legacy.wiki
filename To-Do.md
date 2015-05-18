@@ -10,6 +10,8 @@
 * **contact tile:** 'contact us by email' has 2 white lines which need to be removed (border)
 * **frontpage:** we have a rez problem at 1280. This could be serious and needs to be checked thouroughly! 
 * **frontpage:** check all files used in front page and see where we can compress. How big is the front? Is it too have in data size?
+* **frontpage:** Check the animation of the tiles in CHrome and solve 
+* **frontpage:** Remove invaders and add 'Alf' from Union demo, and other art and make it trivia perhaps. Also, sharpen up the bomb in the bottom bar.
 
 **cPanel**
 
