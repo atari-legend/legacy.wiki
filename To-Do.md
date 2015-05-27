@@ -27,5 +27,5 @@
 * Implement ajax to get faster and more intelligent edits.
 * Error messages, can $_SESSION be used to pass edit/error messages?
 
-Project
+**Project**
 * WE need to check all the JS files (are they all necesarry) and they should be replaced by compressed versions
