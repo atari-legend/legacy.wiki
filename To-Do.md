@@ -13,6 +13,7 @@
 * **frontpage:** Check the animation of the tiles in CHrome and solve 
 * **frontpage:** Remove invaders and add 'Alf' from Union demo, and other art and make it trivia perhaps. Also, sharpen up the bomb in the bottom bar.
 * **screenstar tile:** add a delay on this animation, so it starts after the tiles have slide in position
+* **frontpage:** find a higher rez version of the bomb ... it is not looking as sharp as the bee
 
 **cPanel**
 
@@ -25,3 +26,6 @@
 * Separation of html and php, there are some places where html is molded into the php files.
 * Implement ajax to get faster and more intelligent edits.
 * Error messages, can $_SESSION be used to pass edit/error messages?
+
+Project
+* WE need to check all the JS files (are they all necesarry) and they should be replaced by compressed versions
