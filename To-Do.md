@@ -1,8 +1,8 @@
 **Front page**
 
-* **Latest news tile :** 1) The news images need to be changed 2) a marker will be created to mark a sentence or more of the news update which will be displayed on the front page ([preamble]) 3) We would prefer the checkered board look from the original design (black/green)
+* **Latest news tile :** 1) The news images need to be changed 2) a marker will be created to mark a sentence or more of the news update which will be displayed on the front page ([preamble]) 
 * **Who is it :** New screenshots needed for the DB
-* **latest reviews :**more quality control on reviews. Some reviews need to be translated to comments.
+* **latest reviews :**
 * **Date tile :** DB entries are needed for this, and a new table
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone and added in the DB. DB cleanup needed of this section
 * **welcome tile:** Make the images random (don't always start with Another world) and max 4 should be loaded (for space)
@@ -11,7 +11,6 @@
 * **frontpage:** we have a rez problem at 1280. This could be serious and needs to be checked thouroughly! 
 * **frontpage:** check all files used in front page and see where we can compress. How big is the front? Is it too have in data size?
 * **frontpage:** Check the animation of the tiles in CHrome and solve 
-* **frontpage:** Remove invaders and add 'Alf' from Union demo, and other art and make it trivia perhaps. Also, sharpen up the bomb in the bottom bar.
 * **screenstar tile:** add a delay on this animation, so it starts after the tiles have slide in position
 * **frontpage:** find a higher rez version of the bomb ... it is not looking as sharp as the bee
 
