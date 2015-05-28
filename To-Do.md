@@ -2,7 +2,6 @@
 
 * **Latest news tile :** 1) The news images need to be changed 2) a marker will be created to mark a sentence or more of the news update which will be displayed on the front page ([preamble]) 
 * **Who is it :** New screenshots needed for the DB
-* **latest reviews :**
 * **Date tile :** DB entries are needed for this, and a new table
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone and added in the DB. DB cleanup needed of this section
 * **welcome tile:** Make the images random (don't always start with Another world) and max 4 should be loaded (for space)
