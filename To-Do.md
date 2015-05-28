@@ -5,13 +5,11 @@
 * **Date tile :** DB entries are needed for this, and a new table
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone and added in the DB. DB cleanup needed of this section
 * **welcome tile:** Make the images random (don't always start with Another world) and max 4 should be loaded (for space)
-* **screenstar tile:** padding of 'random comment' should be same as game title, a bit space from the bottom of the comment section (also for other tiles)
-* **contact tile:** 'contact us by email' has 2 white lines which need to be removed (border)
 * **frontpage:** we have a rez problem at 1280. This could be serious and needs to be checked thouroughly! 
 * **frontpage:** check all files used in front page and see where we can compress. How big is the front? Is it too have in data size?
 * **frontpage:** Check the animation of the tiles in CHrome and solve 
 * **screenstar tile:** add a delay on this animation, so it starts after the tiles have slide in position
-* **frontpage:** find a higher rez version of the bomb ... it is not looking as sharp as the bee
+
 
 **cPanel**
 
