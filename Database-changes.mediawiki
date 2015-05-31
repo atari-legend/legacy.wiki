@@ -22,3 +22,13 @@ INSERT INTO menu_types_main (menu_types_text) VALUES ('Source');
 INSERT INTO menu_types_main (menu_types_text) VALUES ('Picture');
 INSERT INTO menu_types_main (menu_types_text) VALUES ('E-zine/doc');
 
+
+CREATE TABLE IF NOT EXISTS `menu_stonish` (
+  `menu_stonish_id` int(255) NOT NULL AUTO_INCREMENT,
+  `sofware_type_id` int(255) NOT NULL,
+  `software_name` varchar(255) NOT NULL,
+  `id_software` int(255) NOT NULL,
+  `menu_disk_id` int(255) NOT NULL,
+  `iddemozoo` int(255) NOT NULL,
+  PRIMARY KEY (`menu_stonish_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
