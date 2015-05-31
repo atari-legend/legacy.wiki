@@ -11,3 +11,5 @@ CREATE TABLE `users_login_attempts` (<br>
 
 Add more indexes to game_id in different game table to speed up queries
 
+There are some naming inconsitencies, I have noticed a few like game_user_comments.comment_id is the fkey to comments.comments_id.
+
