@@ -13,8 +13,6 @@
 
 **cPanel**
 
-* Fixing php errors and warnings.
-* Fixing smarty errors and compile warnings.
 * There are some php pages that need to be separated, several php pages create more then one template file. This is a achived by using conditions. The code is very hard to read and would be simplified by splitting into different files.
 * Separate database modification from the php pages and create separate db_mod_files where modifications are done. **Interview section**
 * Rewrite the users section to properly take into account our new user_management.
