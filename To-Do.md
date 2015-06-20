@@ -14,7 +14,7 @@
 **cPanel**
 
 * There are some php pages that need to be separated, several php pages create more then one template file. This is a achived by using conditions. The code is very hard to read and would be simplified by splitting into different files.
-* Separate database modification from the php pages and create separate db_mod_files where modifications are done. **Interview section**
+* Separate database modification from the php pages and create separate db_mod_files where modifications are done. **Game music section**  **news_add_images.php**  **news_add.php**  **demos_music_detail.php**
 * Rewrite the users section to properly take into account our new user_management.
 * Upgrade html to use more css.
 * Separation of html and php, there are some places where html is molded into the php files.
