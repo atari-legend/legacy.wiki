@@ -17,7 +17,7 @@
 * Rewrite the users section to properly take into account our new user_management.
 * Upgrade html to use more css.
 * Implement ajax to get faster and more intelligent edits.
-* Error messages, can $_SESSION be used to pass edit/error messages?
+* Error messages/notifications, implement messages using $_session('edit_message')
 
 **Project**
 * WE need to check all the JS files (are they all necesarry) and they should be replaced by compressed versions
