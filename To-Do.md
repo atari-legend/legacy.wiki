@@ -13,7 +13,7 @@
 
 **cPanel**
 
-* There are some php pages that need to be separated, several php pages create more then one template file. This is a achived by using conditions. The code is very hard to read and would be simplified by splitting into different files.
+* There are some php pages that need to be separated, several php pages create more then one template file. This is a achived by using conditions. The code is very hard to read and would be simplified by splitting into different files. Demo_music, game_music...
 * Rewrite the users section to properly take into account our new user_management.
 * Upgrade html to use more css.
 * Implement ajax to get faster and more intelligent edits.
