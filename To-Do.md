@@ -5,10 +5,11 @@
 * **Date tile :** DB entries are needed for this, and a new table
 * **Hotlinks images:** the images in the links archive are too small and needs to be redone and added in the DB. DB cleanup needed of this section
 * **welcome tile:** Make the images random (don't always start with Another world) and max 4 should be loaded (for space)
-* **frontpage:** we have a rez problem at 1280. This could be serious and needs to be checked thouroughly! 
 * **frontpage:** check all files used in front page and see where we can compress. How big is the front? Is it too have in data size?
 * **frontpage:** Check the animation of the tiles in CHrome and solve 
 * **screenstar tile:** add a delay on this animation, so it starts after the tiles have slide in position
+* **Tos 2.07 skin : Search bar - the results use the font of the legacy skin, where do I change this?
+* **TOS 2.07 skin : side menu skin selector - the hover effect is different than the others, but I can't seem to change this - anyone?
 
 
 **cPanel**
