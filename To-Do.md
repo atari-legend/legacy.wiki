@@ -10,7 +10,6 @@
 * **screenstar tile:** add a delay on this animation, so it starts after the tiles have slide in position
 * **Tos 2.07 skin:** Search bar - the results use the font of the legacy skin, where do I change this?
 * **TOS 2.07 skin:** side menu skin selector - the hover effect is different than the others, but I can't seem to change this - anyone?
-* **all skins:** log out button not correct 
 * **TOS 2.07 skin:** link visited not correct color
 
 **cPanel**
