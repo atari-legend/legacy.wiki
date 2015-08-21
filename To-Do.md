@@ -12,6 +12,11 @@
 * **TOS 2.07/PICASSO skin:** side menu skin selector - the hover effect is different than the others, but I can't seem to change this - anyone?
 * **TOS 2.07/PICASSO skin:** buildup of sliding tile not completely correct, compared to legacy, which is. The tops of the tiles appear when page is loaded, instead of when sliding.
 
+**Main game page**
+* Add a 'flag' when a game is completed, when all data is there (publisher, dev, box ...) 
+* Add a 'last updated by' text
+
+
 **cPanel**
 
 * There are some php pages that need to be separated, several php pages create more then one template file. This is a achived by using conditions. The code is very hard to read and would be simplified by splitting into different files. Demo_music, game_music...
