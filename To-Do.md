@@ -24,7 +24,7 @@
 * Upgrade html to use more css.
 * Implement ajax to get faster and more intelligent edits.
 * Error messages/notifications, implement messages using $_session('edit_message')
-* **LINK SECTION **: adding link --> KARMA stuff has been commented out as I can't get the MYSQL to work
+* **LINK SECTION ** : adding link --> KARMA stuff has been commented out as I can't get the MYSQL to work
 
 **Project**
 * WE need to check all the JS files (are they all necesarry) and they should be replaced by compressed versions
