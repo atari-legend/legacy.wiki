@@ -25,6 +25,7 @@
 * Implement ajax to get faster and more intelligent edits.
 * Error messages/notifications, implement messages using $_session('edit_message')
 * **LINK SECTION ** : adding link --> KARMA stuff has been commented out as I can't get the MYSQL to work
+* **LINK SECTION ** : when going to a rez of about 750pix wide (when there is no left menu), the adding of a category in the modify links section is not working anymore. When going even less wide, it works again ... 
 
 **Project**
 * WE need to check all the JS files (are they all necesarry) and they should be replaced by compressed versions
