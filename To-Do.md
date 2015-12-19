@@ -20,11 +20,9 @@
 **cPanel**
 
 * There are some php pages that need to be separated, several php pages create more then one template file. This is a achived by using conditions. The code is very hard to read and would be simplified by splitting into different files. Demo_music, game_music...
-* Rewrite the users section to properly take into account our new user_management.
 * Upgrade html to use more css.
 * Implement ajax to get faster and more intelligent edits.
 * Error messages/notifications, implement messages using $_session('edit_message')
-* **LINK SECTION ** : adding link --> KARMA stuff has been commented out as I can't get the MYSQL to work
 * **LINK SECTION ** : when going to a rez of about 750pix wide (when there is no left menu), the adding of a category in the modify links section is not working anymore. When going even less wide, it works again ... 
 
 **Project**
