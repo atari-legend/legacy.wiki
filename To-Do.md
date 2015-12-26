@@ -18,7 +18,6 @@
 
 **cPanel**
 
-* There are some php pages that need to be separated, several php pages create more then one template file. This is a achived by using conditions. The code is very hard to read and would be simplified by splitting into different files. Demo_music, game_music...
 * Upgrade html to use more css.
 * Implement ajax to get faster and more intelligent edits.
 * Error messages/notifications, implement messages using $_session('edit_message')
