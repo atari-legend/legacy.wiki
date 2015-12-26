@@ -13,7 +13,6 @@
 * **TOS 2.07/PICASSO skin:** buildup of sliding tile not completely correct, compared to legacy, which is. The tops of the tiles appear when page is loaded, instead of when sliding.
 
 **Main game page**
-* Add a 'flag' when a game is completed, when all data is there (publisher, dev, box ...) 
 * Add a 'last updated by' text
 
 
