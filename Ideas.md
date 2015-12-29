@@ -1,9 +1,6 @@
 * Log on using facebook
 check out http://hybridauth.sourceforge.net/ this could possibly do what we want.
 
-* When a news update is performed, this should automatically be posted on the AL facebook page
-* At the user profile page, people should be able to enter their facebook, twitter, email and AF profile. Also cool would be 'currently playing', 'currently listening', 'currently watching' ... 
-* New skin ideas : AL classic – Classic AL tribute, AL Graveyard - ST Graveyard tribute, AL Paci – Pacidemo tribute, AL Zone – Atarizone tribute
 * Change log.
 Quick sketch for changelog.
 
