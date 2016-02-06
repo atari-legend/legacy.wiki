@@ -38,7 +38,7 @@ CREATE TABLE IF NOT EXISTS `menu_stonish` (
 
 ## Notes on creating a database update section in the cpanel.
 
-We need a table where we logg database changes/updates with fields such as:
+**We need a table where we logg database changes/updates with fields such as:**
 
 1. Update description.
 1. Actual alter code for alter history purpose, perhaps save the content of the entire php script file.
@@ -47,7 +47,7 @@ We need a table where we logg database changes/updates with fields such as:
 1. Script file name.
 1. Unique identifier - not autoincrement but dev assigned.
 
-Thoughts regarding the actual update script
+**Thoughts regarding the actual update script**
 
 1. script should have a test and execute part.
 1. Test part should check if table, table field or index exist.
