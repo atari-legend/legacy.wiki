@@ -1,4 +1,4 @@
-# New User Management<br>
+## New User Management<br>
 <br>
 Database changes<br>
 ```php
@@ -11,8 +11,6 @@ CREATE TABLE `users_login_attempts`
 )
 ```
 Add more indexes to game_id in different game table to speed up queries
-
-There are some naming inconsitencies, I have noticed a few like game_user_comments.comment_id is the fkey to comments.comments_id.
 
 The following need to be added to import stonish db
 
