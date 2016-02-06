@@ -35,3 +35,20 @@ CREATE TABLE IF NOT EXISTS `menu_stonish` (
   PRIMARY KEY (`menu_stonish_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
 ```
+
+## Notes on creating a database update section in the cpanel.
+
+We need a table where we logg database changes/updates with fields such as:
+
+Update description
+Actual alter code for alter history purpose, perhaps save the content of the entire php script file.
+Execute timestamp
+Implementation state
+Script file name
+Unique identifier - not autoincrement but dev assigned
+
+* script should have a test and execute part.
+** Test part should check if table, table field or index exist.
+** The exectute part should if the above if statement returns false execute.
+
+
