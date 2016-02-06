@@ -40,15 +40,15 @@ CREATE TABLE IF NOT EXISTS `menu_stonish` (
 
 We need a table where we logg database changes/updates with fields such as:
 
-* Update description.
-* Actual alter code for alter history purpose, perhaps save the content of the entire php script file.
-* Execute timestamp.
-* Implementation state.
-* Script file name.
-* Unique identifier - not autoincrement but dev assigned.
+1. Update description.
+1. Actual alter code for alter history purpose, perhaps save the content of the entire php script file.
+1. Execute timestamp.
+1. Implementation state.
+1. Script file name.
+1. Unique identifier - not autoincrement but dev assigned.
 
-* script should have a test and execute part.
-* Test part should check if table, table field or index exist.
-* The exectute part should if the above if statement returns false execute.
+1. script should have a test and execute part.
+1. Test part should check if table, table field or index exist.
+1. The exectute part should if the above if statement returns false execute.
 
 
