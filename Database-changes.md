@@ -47,8 +47,10 @@ We need a table where we logg database changes/updates with fields such as:
 1. Script file name.
 1. Unique identifier - not autoincrement but dev assigned.
 
+Thoughts regarding the actual update script
+
 1. script should have a test and execute part.
 1. Test part should check if table, table field or index exist.
-1. The exectute part should if the above if statement returns false execute.
+1. The exectute part should if the above IF statement returns FALSE execute.
 
 
