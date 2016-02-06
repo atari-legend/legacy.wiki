@@ -15,6 +15,8 @@ Add more indexes to game_id in different game table to speed up queries
 There are some naming inconsitencies, I have noticed a few like game_user_comments.comment_id is the fkey to comments.comments_id.
 
 The following need to be added to import stonish db
+
+```php
 INSERT INTO menu_types_main (menu_types_text) VALUES ('Game');
 INSERT INTO menu_types_main (menu_types_text) VALUES ('Demo');
 INSERT INTO menu_types_main (menu_types_text) VALUES ('Tool');
@@ -22,6 +24,7 @@ INSERT INTO menu_types_main (menu_types_text) VALUES ('Music'),
 INSERT INTO menu_types_main (menu_types_text) VALUES ('Source');
 INSERT INTO menu_types_main (menu_types_text) VALUES ('Picture');
 INSERT INTO menu_types_main (menu_types_text) VALUES ('E-zine/doc');
+```
 
 ```php
 CREATE TABLE IF NOT EXISTS `menu_stonish` (
