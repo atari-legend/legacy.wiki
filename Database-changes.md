@@ -23,7 +23,7 @@ INSERT INTO menu_types_main (menu_types_text) VALUES ('Source');
 INSERT INTO menu_types_main (menu_types_text) VALUES ('Picture');
 INSERT INTO menu_types_main (menu_types_text) VALUES ('E-zine/doc');
 
-
+```mysql
 CREATE TABLE IF NOT EXISTS `menu_stonish` (
   `menu_stonish_id` int(255) NOT NULL AUTO_INCREMENT,
   `sofware_type_id` int(255) NOT NULL,
@@ -33,3 +33,4 @@ CREATE TABLE IF NOT EXISTS `menu_stonish` (
   `iddemozoo` int(255) NOT NULL,
   PRIMARY KEY (`menu_stonish_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+```
