@@ -60,24 +60,18 @@ The idea is that we create small php scripts(see example below) that do certain 
 
 ```php
 
-$description = "Create a stonish table which will be needed to import the 
-Stonish database into AL";
+$description = "Create a table for managing user login attempts";
 $database_update = 1;
 
 $test = $mysqli->query("SELECT * FROM information_schema.tables 
-WHERE table_schema = 'atarilegend' AND table_name = 'menu_stonish' LIMIT 1";
+WHERE table_schema = 'atarilegend' AND table_name = 'users_login_attempts' LIMIT 1";
 
 if ($test==0) {
-	
-	$mysqli->query("CREATE TABLE IF NOT EXISTS `menu_stonish` (
-	`menu_stonish_id` int(255) NOT NULL AUTO_INCREMENT,
-	`sofware_type_id` int(255) NOT NULL,
-	`software_name` varchar(255) NOT NULL,
-	`id_software` int(255) NOT NULL,
-	`menu_disk_id` int(255) NOT NULL,
-	`iddemozoo` int(255) NOT NULL,
-	PRIMARY KEY (`menu_stonish_id`)
-) 	ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;";
-	
+
+    $mysqli->query("CREATE TABLE `users_login_attempts`
+    `user_id` INT(11) NOT NULL,
+    `time` VARCHAR(30) NOT NULL
+)";
+
 }
 ```
