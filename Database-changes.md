@@ -53,4 +53,22 @@ CREATE TABLE IF NOT EXISTS `menu_stonish` (
 1. Test part should check if table, table field or index exist.
 1. The exectute part should if the above IF statement returns FALSE execute.
 
+**Example code**
 
+```php
+$test = $mysqli->query("SELECT * FROM information_schema.tables WHERE table_schema = 'atarilegend' AND table_name = 'menu_stonish' LIMIT 1";
+
+if ($test==0) {
+	
+	$mysqli->query("CREATE TABLE IF NOT EXISTS `menu_stonish` (
+	`menu_stonish_id` int(255) NOT NULL AUTO_INCREMENT,
+	`sofware_type_id` int(255) NOT NULL,
+	`software_name` varchar(255) NOT NULL,
+	`id_software` int(255) NOT NULL,
+	`menu_disk_id` int(255) NOT NULL,
+	`iddemozoo` int(255) NOT NULL,
+	PRIMARY KEY (`menu_stonish_id`)
+) 	ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;";
+	
+}
+```
