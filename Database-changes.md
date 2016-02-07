@@ -59,6 +59,10 @@ The idea is that we create small php scripts(see example below) that do certain 
 **Example code**
 
 ```php
+
+$description = "Create a stonish table which will be needed to import the Stonish database into AL";
+$database_update = 1;
+
 $test = $mysqli->query("SELECT * FROM information_schema.tables 
 WHERE table_schema = 'atarilegend' AND table_name = 'menu_stonish' LIMIT 1";
 
