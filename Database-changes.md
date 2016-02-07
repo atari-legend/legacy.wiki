@@ -38,6 +38,8 @@ CREATE TABLE IF NOT EXISTS `menu_stonish` (
 
 ## Notes on creating a database update section in the cpanel.
 
+The idea is that we create small php scripts(see example below) that do certain db update tasks. We then put them in a certain folder on the server. When placed there the cpanel will detect this new update file and display it in a section of the cpanel where the updates are performed. In this section we can the choose to run the update script. After the script has completed it will be automatically deleted but saved in a logg table for the updates.
+
 **We need a table where we logg database changes/updates with fields such as:**
 
 1. Update description.
@@ -46,6 +48,7 @@ CREATE TABLE IF NOT EXISTS `menu_stonish` (
 1. Implementation state.
 1. Script file name.
 1. Unique identifier - not autoincrement but dev assigned.
+1. Unique identifier - an autoincrement primary key.
 
 **Thoughts regarding the actual update script**
 
