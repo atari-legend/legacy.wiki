@@ -60,7 +60,8 @@ The idea is that we create small php scripts(see example below) that do certain 
 
 ```php
 
-$description = "Create a stonish table which will be needed to import the Stonish database into AL";
+$description = "Create a stonish table which will be needed to import the 
+Stonish database into AL";
 $database_update = 1;
 
 $test = $mysqli->query("SELECT * FROM information_schema.tables 
