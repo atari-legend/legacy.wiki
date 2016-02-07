@@ -56,7 +56,8 @@ CREATE TABLE IF NOT EXISTS `menu_stonish` (
 **Example code**
 
 ```php
-$test = $mysqli->query("SELECT * FROM information_schema.tables WHERE table_schema = 'atarilegend' AND table_name = 'menu_stonish' LIMIT 1";
+$test = $mysqli->query("SELECT * FROM information_schema.tables 
+WHERE table_schema = 'atarilegend' AND table_name = 'menu_stonish' LIMIT 1";
 
 if ($test==0) {
 	
