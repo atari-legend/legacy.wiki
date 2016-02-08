@@ -60,18 +60,21 @@ The idea is that we create small php scripts(see example below) that do certain 
 
 ```php
 
-$description = "Create a table for managing user login attempts";
-$database_update = 1;
+// Description of what the change will do.
+$description = "Create a table for managing user login attempts"; 
 
-$test = $mysqli->query("SELECT * FROM information_schema.tables 
+// Unique identifier set by developer.
+$database_update = 1; 
+
+// Should the database change query execute if test is true or false
+$execute_condition = false; 
+
+//This is the test query, the query should be made to get an either true or false result.
+$test_condition = "SELECT * FROM information_schema.tables 
 WHERE table_schema = 'atarilegend' AND table_name = 'users_login_attempts' LIMIT 1";
 
-if ($test==0) {
-
-    $mysqli->query("CREATE TABLE `users_login_attempts`
+// Database change 
+$database_update = "CREATE TABLE `users_login_attempts`
     `user_id` INT(11) NOT NULL,
-    `time` VARCHAR(30) NOT NULL
-)";
-
-}
+    `time` VARCHAR(30) NOT NULL";
 ```
