@@ -1,0 +1,6 @@
+On this page I would like to add some tips for writing better code - If you have other remarks or ideas, please just update the page.
+
+- We need to start seperate the javascript code from the HTML and divide in different logical chunks (JS files) like game.js, menu.js ...
+- Use the new pop upscreated in the menu section
+- Use standard HTML checks on input field (input type=number, type=password ...) instead of javascript
+- Use stored procedures
