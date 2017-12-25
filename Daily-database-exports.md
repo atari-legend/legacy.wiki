@@ -39,3 +39,12 @@ DB_NAME=...
 ```
 
 They are set to run once a day (`@daily`).
+
+## Game images archive
+
+In addition, we provide a daily archive of all game related images (screenshots, boxarts, etc). This is achieved in a similar fashion via a cron job to create a ZIP file:
+
+```
+# Daily archive of game images
+@daily /usr/bin/zip -r "$HOME/data/database-dumps/$(date +\%Y-\%m-\%d)-game-images.zip" $HOME/data/images/game_*
+```
