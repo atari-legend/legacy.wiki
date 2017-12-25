@@ -46,5 +46,5 @@ In addition, we provide a daily archive of all game related images (screenshots,
 
 ```
 # Daily archive of game images
-@daily /usr/bin/zip -r "$HOME/data/database-dumps/$(date +\%Y-\%m-\%d)-game-images.zip" $HOME/data/images/game_*
+@daily /usr/bin/zip -qr "$HOME/data/database-dumps/$(date +\%Y-\%m-\%d)-game-images.zip" $HOME/data/images/game_*
 ```
