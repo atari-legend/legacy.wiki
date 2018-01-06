@@ -48,3 +48,13 @@ In addition, we provide a daily archive of all game related images (screenshots,
 # Daily archive of game images
 @daily /usr/bin/zip -qr "$HOME/data/database-dumps/$(date +\%Y-\%m-\%d)-game-images.zip" $HOME/data/images/game_*
 ```
+
+## Purging of old dumps and image archive
+
+A purge script has been written to remove old dumps (> 30d), and is also called via the crontab:
+
+```
+# Daily purge of backups and dumps older than 30d
+@daily /usr/bin/php5.5-cli $HOME/php/admin/administration/purge_db_dumps.php $HOME/data/database-backups
+@daily /usr/bin/php5.5-cli $HOME/php/admin/administration/purge_db_dumps.php $HOME/data/database-dumps
+```
