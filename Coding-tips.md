@@ -4,3 +4,4 @@ On this page I would like to add some tips for writing better code - If you have
 - Use the new pop ups created in the menu section
 - Use standard HTML checks on input field (input type=number, type=password ...) instead of javascript (see pull request #359 for tips on this by Nico)
 - Use stored procedures (check out pull request #359 for a lot of info on stored procedures by Nico) 
+- The database tables themselves can be documented in mysql as well using techniques explained in pull request #381 - We should do this
