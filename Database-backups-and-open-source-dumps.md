@@ -57,10 +57,12 @@ This is achieved in a similar fashion via a cron job to create a ZIP file:
 
 ## Purging of old dumps and image archive
 
-A purge script has been written to remove old dumps (> 30d), and is also called via the crontab:
+A purge script has been written to remove old dumps, and is also called via the crontab:
 
 ```
-# Purge of backups and dumps older than 30d
-@daily /usr/bin/php7.1-cli $HOME/php/admin/administration/purge_db_dumps.php -q $HOME/data/database-backups
+# Purge of backups older than 1 year and dumps older than 30 days
+@daily /usr/bin/php7.1-cli $HOME/php/admin/administration/purge_db_dumps.php -i=P1Y -q $HOME/data/database-backups
 @daily /usr/bin/php7.1-cli $HOME/php/admin/administration/purge_db_dumps.php -q $HOME/data/database-dumps
 ```
+
+Backups are kept for 1 year, open source dumps for 30 days.
