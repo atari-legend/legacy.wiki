@@ -46,13 +46,13 @@ At the time of writing internal backups are done daily (`@daily`), public dumps 
 
 The `MAILTO` option list emails that will receive the output of the scripts. Scripts are silent by default and only output information when there's an error, so that we only get an email when there's a problem rather than every day.
 
-## Game images archive
+## Images archive
 
 This is achieved in a similar fashion via a cron job to create a ZIP file:
 
 ```
-# Archive of game images
-@weekly /usr/bin/zip -qr "$HOME/data/database-dumps/$(date +\%Y-\%m-\%d)-game-images.zip" $HOME/data/images/game_*
+# Archive of all images
+@weekly /usr/bin/zip -qr "$HOME/data/database-dumps/$(date +\%Y-\%m-\%d)-images.zip" $HOME/data/images/*
 ```
 
 ## Purging of old dumps and image archive
