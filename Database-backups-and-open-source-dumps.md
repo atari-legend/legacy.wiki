@@ -65,4 +65,4 @@ A purge script has been written to remove old dumps, and is also called via the 
 @daily /usr/bin/php7.1-cli $HOME/php/admin/administration/purge_db_dumps.php -q $HOME/data/database-dumps
 ```
 
-Backups are kept for 1 year, open source dumps for 30 days.
+Backups are kept for 1 year, open source dumps for 30 days (including the images ZIP archive which lives in the same `database-dumps/` folder).
