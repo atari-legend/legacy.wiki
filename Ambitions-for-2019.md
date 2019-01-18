@@ -23,7 +23,7 @@ Interviews
 * Xavier Kral : Creator of Son SHu Shi & Iko San. _(status : Bruno is trying to interview the creator)_
 * Karl Hornell : Creator of iceblox plus _(status : This is currently just an idea. Need to contact person)_
 * Jimmy Hotz : Creator of the Atari Hotbox _(status : AF member 'Mindthreat' contacted me a year ago, but Jimmy has not yet responded to his interview questions)_
-* Michael Sundell : Founder of Unique Developments Sweden. Contacted him august 8, 2018. Today (18-01-2019) I got a reply that he is willing today an interview. _(Status : questions sent)_
+* Michael Sundell : Founder of Unique Developments Sweden. Contacted him august 8, 2018. Today (18-01-2019) I got a reply that he is willing to do an interview. _(Status : questions sent)_
 
 Reviews
 
