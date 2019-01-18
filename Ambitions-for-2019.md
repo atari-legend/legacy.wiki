@@ -18,11 +18,12 @@ Q3-Q4 2019
 Interviews 
 
 * Dave Marley : Member of LSD/Automation and Mad Visions _(status : questions sent)_
-* Colin Porch : MEmber of Ocean software, is working on a new version of Head over Heels _(status : Mike will visit him on Tuesday 15-01 to get the new game. AL will be testing this)_
+* Colin Porch : Member of Ocean software, is working on a new version of Head over Heels _(status : Mike will visit him on Tuesday 15-01 to get the new game. AL will be testing this)_
 * Tomchi : Developer of R0x and R0x Zero _(status : questions sent by Bruno)_
 * Xavier Kral : Creator of Son SHu Shi & Iko San. _(status : Bruno is trying to interview the creator)_
 * Karl Hornell : Creator of iceblox plus _(status : This is currently just an idea. Need to contact person)_
 * Jimmy Hotz : Creator of the Atari Hotbox _(status : AF member 'Mindthreat' contacted me a year ago, but Jimmy has not yet responded to his interview questions)_
+* Michael Sundell : Founder of Unique Developments Sweden. Contacted him august 8, 2018. Today (18-01-2019) I got a reply that he is willing today an interview.
 
 Reviews
 
