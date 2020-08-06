@@ -12,6 +12,8 @@ This calls a `deploy.sh` script that checks which branch is currently built, and
 
 The script uses `$DEV_DEPLOY_...` environment variables, which have been encrypted in the Shippable so that they are not stored into the `shippable.yml` file (See the [Shippable documentation](http://docs.shippable.com/ci/env-vars/#secure-variables)). They store the user name and host name of the development server, as well as which target folder to synchronize on the server.
 
+:warning: Make sure to use the **main account** for the hosting, as it's the only one that allows SSH connections. The other sub-accounts only allow FTP / SFTP.
+
 Finally Shippable [generates a SSH public key](http://docs.shippable.com/ci/ssh-keys/) for each configuration. This SSH key has been added to the development server under `.ssh/authorized_keys` to allow Shippable to SSH to the server.
 
 The script also attempt to run the DB update script by calling it via the PHP command line interface.
