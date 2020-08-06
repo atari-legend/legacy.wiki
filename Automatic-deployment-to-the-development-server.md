@@ -12,7 +12,8 @@ This calls a `deploy.sh` script that checks which branch is currently built, and
 
 The script uses `$DEV_DEPLOY_...` environment variables, which have been encrypted in the Shippable so that they are not stored into the `shippable.yml` file (See the [Shippable documentation](http://docs.shippable.com/ci/env-vars/#secure-variables)). They store the user name and host name of the development server, as well as which target folder to synchronize on the server.
 
-:warning: Make sure to use the **main account** for the hosting, as it's the only one that allows SSH connections. The other sub-accounts only allow FTP / SFTP.
+- :warning: Make sure to use the **main account** for the hosting, as it's the only one that allows SSH connections. The other sub-accounts only allow FTP / SFTP.
+- With the current hosting, use `atarilegend/` as the development deployment folder, and `.` for the production one.
 
 Finally Shippable [generates a SSH public key](http://docs.shippable.com/ci/ssh-keys/) for each configuration. This SSH key has been added to the development server under `.ssh/authorized_keys` to allow Shippable to SSH to the server.
 
