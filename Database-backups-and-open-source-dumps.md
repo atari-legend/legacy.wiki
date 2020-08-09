@@ -18,7 +18,7 @@ The dumps are made using the `mysqldump` command, as documented [in the 1and1 he
 
 The name of the file is automatically generated using the current date via the `$()` shell expansion. Escaping the `\%` is needed as '%' has a special meaning in cron (see below).
 
-The public dump is made with the same command, but with the additional flag `--ignore-table=$DB_NAME.users` to ignore the `users` table.
+The public dump is made with the same command, but with the additional flag `--ignore-table=$DB_NAME.users` to ignore the `users` table. In addition the `users` table structure (DDL) is dumped, allowing people to re-recreate it but empty.
 
 ## Scheduling
 
@@ -40,6 +40,9 @@ DB_NAME=...
 # Dump of the database without the user table (containing password hashes)
 # to distribute the database publicly
 @weekly /usr/bin/mysqldump --no-create-db=true --host=$DB_HOST --password=$DB_PASS --user=$DB_USER $DB_NAME --ignore-table=$DB_NAME.users | gzip > "$HOME/data/database-dumps/$(date +\%Y-\%m-\%d).sql.gz"
+# Dump the users table structure only, so that we provide a complete
+# DB structure
+@weekly /usr/bin/mysqldump --no-create-db=true --host=$DB_HOST --password=$DB_PASS --user=$DB_USER --no-data $DB_NAME users | gzip > "$HOME/data/database-dumps/$(date +\%Y-\%m-\%d)-users-ddl.sql.gz"
 ```
 
 At the time of writing internal backups are done daily (`@daily`), public dumps weekly (`@weekly`).
